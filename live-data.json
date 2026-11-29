@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29 17:01:44 UTC",
+  "generatedAt": "2026-11-29 23:14:40 UTC",
   "quotes": {
     "VNM": {
       "symbol": "VNM.VN",
@@ -418,19 +418,14 @@
   "commodities": {
     "milk": {
       "symbol": "DC=F",
-      "price": 17.77,
-      "change": 1.11,
-      "changePct": 0.066627,
-      "volume": 54,
+      "price": 17.34,
+      "change": 0.68,
+      "changePct": 0.040816,
+      "volume": 1,
       "currency": "USD",
       "exchange": "CME",
-      "timestamp": "2026-11-25",
+      "timestamp": "2026-11-29",
       "history": [
-        {
-          "date": "2026-10-15",
-          "close": 15.2,
-          "volume": 555
-        },
         {
           "date": "2026-10-16",
           "close": 15.27,
@@ -575,6 +570,11 @@
           "date": "2026-11-25",
           "close": 17.77,
           "volume": 54
+        },
+        {
+          "date": "2026-11-29",
+          "close": 17.34,
+          "volume": 1
         }
       ],
       "source": "Yahoo Finance chart",
@@ -586,7 +586,7 @@
       "price": 18.81,
       "change": 1.25,
       "changePct": 0.071185,
-      "volume": 79465,
+      "volume": 79463,
       "currency": "USX",
       "exchange": "NYB",
       "timestamp": "2026-11-27",
@@ -739,7 +739,7 @@
         {
           "date": "2026-11-27",
           "close": 18.81,
-          "volume": 79465
+          "volume": 79463
         }
       ],
       "source": "Yahoo Finance chart",
@@ -916,7 +916,7 @@
       "price": 2786.0,
       "change": -592.25,
       "changePct": -0.175313,
-      "volume": 66,
+      "volume": 67,
       "currency": "USD",
       "exchange": "CMX",
       "timestamp": "2026-11-27",
@@ -1069,7 +1069,7 @@
         {
           "date": "2026-11-27",
           "close": 2786.0,
-          "volume": 66
+          "volume": 67
         }
       ],
       "source": "Yahoo Finance chart",
