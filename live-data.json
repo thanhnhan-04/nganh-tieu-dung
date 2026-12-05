@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05 03:13:14 UTC",
+  "generatedAt": "2026-12-05 12:21:01 UTC",
   "quotes": {
     "VNM": {
       "symbol": "VNM.VN",
@@ -403,10 +403,10 @@
   "commodities": {
     "milk": {
       "symbol": "DC=F",
-      "price": 16.82,
-      "change": 0.64,
-      "changePct": 0.039555,
-      "volume": 585,
+      "price": 17.16,
+      "change": 0.98,
+      "changePct": 0.060569,
+      "volume": 289,
       "currency": "USD",
       "exchange": "CME",
       "timestamp": "2026-12-04",
@@ -558,8 +558,8 @@
         },
         {
           "date": "2026-12-04",
-          "close": 16.82,
-          "volume": 585
+          "close": 17.16,
+          "volume": 289
         }
       ],
       "source": "Yahoo Finance chart",
@@ -568,10 +568,10 @@
     },
     "sugar": {
       "symbol": "SB=F",
-      "price": 18.04,
-      "change": -0.03,
-      "changePct": -0.00166,
-      "volume": 54151,
+      "price": 18.08,
+      "change": 0.01,
+      "changePct": 0.000553,
+      "volume": 36426,
       "currency": "USX",
       "exchange": "NYB",
       "timestamp": "2026-12-04",
@@ -723,8 +723,8 @@
         },
         {
           "date": "2026-12-04",
-          "close": 18.04,
-          "volume": 54151
+          "close": 18.08,
+          "volume": 36426
         }
       ],
       "source": "Yahoo Finance chart",
@@ -736,7 +736,7 @@
       "price": 1258.0,
       "change": -35.75,
       "changePct": -0.027633,
-      "volume": 91146,
+      "volume": 121151,
       "currency": "USX",
       "exchange": "CBT",
       "timestamp": "2026-12-04",
@@ -889,7 +889,7 @@
         {
           "date": "2026-12-04",
           "close": 1258.0,
-          "volume": 91146
+          "volume": 121151
         }
       ],
       "source": "Yahoo Finance chart",
@@ -898,10 +898,10 @@
     },
     "aluminum": {
       "symbol": "ALI=F",
-      "price": 2880.75,
-      "change": -558.5,
-      "changePct": -0.16239,
-      "volume": 149,
+      "price": 2929.25,
+      "change": -510.0,
+      "changePct": -0.148288,
+      "volume": 4,
       "currency": "USD",
       "exchange": "CMX",
       "timestamp": "2026-12-04",
@@ -1053,8 +1053,8 @@
         },
         {
           "date": "2026-12-04",
-          "close": 2880.75,
-          "volume": 149
+          "close": 2929.25,
+          "volume": 4
         }
       ],
       "source": "Yahoo Finance chart",
