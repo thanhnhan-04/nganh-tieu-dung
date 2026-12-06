@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06 09:56:33 UTC",
+  "generatedAt": "2026-12-06 18:27:40 UTC",
   "quotes": {
     "VNM": {
       "symbol": "VNM.VN",
@@ -568,9 +568,9 @@
     },
     "sugar": {
       "symbol": "SB=F",
-      "price": 18.04,
-      "change": -0.06,
-      "changePct": -0.003315,
+      "price": 18.08,
+      "change": -0.02,
+      "changePct": -0.001105,
       "volume": 54151,
       "currency": "USX",
       "exchange": "NYB",
@@ -723,7 +723,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 18.04,
+          "close": 18.08,
           "volume": 54151
         }
       ],
@@ -1063,19 +1063,14 @@
     },
     "fx": {
       "symbol": "VND=X",
-      "price": 26287.0,
-      "change": 217.0,
-      "changePct": 0.008324,
+      "price": 26073.0,
+      "change": 3.0,
+      "changePct": 0.000115,
       "volume": 0,
       "currency": "VND",
       "exchange": "CCY",
-      "timestamp": "2026-12-04",
+      "timestamp": "2026-12-06",
       "history": [
-        {
-          "date": "2026-10-26",
-          "close": 25840.0,
-          "volume": 0
-        },
         {
           "date": "2026-10-27",
           "close": 25841.0,
@@ -1219,6 +1214,11 @@
         {
           "date": "2026-12-04",
           "close": 26287.0,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-06",
+          "close": 26073.0,
           "volume": 0
         }
       ],
