@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18 07:31:54 UTC",
+  "generatedAt": "2026-12-18 14:30:36 UTC",
   "quotes": {
     "VNM": {
       "symbol": "VNM.VN",
-      "price": 52300.0,
-      "change": 300.0,
-      "changePct": 0.005769,
-      "volume": 1599940,
+      "price": 52000.0,
+      "change": 0.0,
+      "changePct": 0.0,
+      "volume": 2286800,
       "currency": "VND",
       "exchange": "VSE",
       "timestamp": "2026-12-18",
@@ -123,8 +123,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 52300.0,
-          "volume": 1599940
+          "close": 52000.0,
+          "volume": 2286800
         }
       ],
       "source": "Yahoo Finance chart",
@@ -133,10 +133,10 @@
     },
     "MCM": {
       "symbol": "MCM.VN",
-      "price": 24900.0,
-      "change": 250.0,
-      "changePct": 0.010142,
-      "volume": 7800,
+      "price": 23900.0,
+      "change": -750.0,
+      "changePct": -0.030426,
+      "volume": 12300,
       "currency": "VND",
       "exchange": "VSE",
       "timestamp": "2026-12-18",
@@ -253,8 +253,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 24900.0,
-          "volume": 7800
+          "close": 23900.0,
+          "volume": 12300
         }
       ],
       "source": "Yahoo Finance chart",
@@ -271,10 +271,10 @@
     },
     "SAB": {
       "symbol": "SAB.VN",
-      "price": 43600.0,
-      "change": 600.0,
-      "changePct": 0.013953,
-      "volume": 216059,
+      "price": 43500.0,
+      "change": 500.0,
+      "changePct": 0.011628,
+      "volume": 304551,
       "currency": "VND",
       "exchange": "VSE",
       "timestamp": "2026-12-18",
@@ -391,8 +391,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 43600.0,
-          "volume": 216059
+          "close": 43500.0,
+          "volume": 304551
         }
       ],
       "source": "Yahoo Finance chart",
@@ -403,19 +403,14 @@
   "commodities": {
     "milk": {
       "symbol": "DC=F",
-      "price": 17.1,
-      "change": 0.94,
-      "changePct": 0.058168,
-      "volume": 282,
+      "price": 16.59,
+      "change": 0.43,
+      "changePct": 0.026609,
+      "volume": 35,
       "currency": "USD",
       "exchange": "CME",
-      "timestamp": "2026-12-17",
+      "timestamp": "2026-12-18",
       "history": [
-        {
-          "date": "2026-11-04",
-          "close": 17.85,
-          "volume": 298
-        },
         {
           "date": "2026-11-05",
           "close": 17.68,
@@ -560,6 +555,11 @@
           "date": "2026-12-17",
           "close": 17.1,
           "volume": 282
+        },
+        {
+          "date": "2026-12-18",
+          "close": 16.59,
+          "volume": 35
         }
       ],
       "source": "Yahoo Finance chart",
@@ -568,19 +568,14 @@
     },
     "sugar": {
       "symbol": "SB=F",
-      "price": 17.76,
-      "change": 0.4,
-      "changePct": 0.023041,
-      "volume": 51860,
+      "price": 17.91,
+      "change": 0.55,
+      "changePct": 0.031682,
+      "volume": 18304,
       "currency": "USX",
       "exchange": "NYB",
-      "timestamp": "2026-12-17",
+      "timestamp": "2026-12-18",
       "history": [
-        {
-          "date": "2026-11-05",
-          "close": 18.56,
-          "volume": 78404
-        },
         {
           "date": "2026-11-06",
           "close": 18.24,
@@ -725,6 +720,11 @@
           "date": "2026-12-17",
           "close": 17.76,
           "volume": 51860
+        },
+        {
+          "date": "2026-12-18",
+          "close": 17.91,
+          "volume": 18304
         }
       ],
       "source": "Yahoo Finance chart",
@@ -733,10 +733,10 @@
     },
     "soybean": {
       "symbol": "ZS=F",
-      "price": 1265.25,
-      "change": -38.25,
-      "changePct": -0.029344,
-      "volume": 14170,
+      "price": 1266.5,
+      "change": -37.0,
+      "changePct": -0.028385,
+      "volume": 29920,
       "currency": "USX",
       "exchange": "CBT",
       "timestamp": "2026-12-18",
@@ -888,8 +888,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 1265.25,
-          "volume": 14170
+          "close": 1266.5,
+          "volume": 29920
         }
       ],
       "source": "Yahoo Finance chart",
@@ -898,10 +898,10 @@
     },
     "aluminum": {
       "symbol": "ALI=F",
-      "price": 2770.0,
-      "change": -676.75,
-      "changePct": -0.196344,
-      "volume": 7,
+      "price": 2796.75,
+      "change": -650.0,
+      "changePct": -0.188583,
+      "volume": 50,
       "currency": "USD",
       "exchange": "CMX",
       "timestamp": "2026-12-18",
@@ -1053,8 +1053,8 @@
         },
         {
           "date": "2026-12-18",
-          "close": 2770.0,
-          "volume": 7
+          "close": 2796.75,
+          "volume": 50
         }
       ],
       "source": "Yahoo Finance chart",
@@ -1063,9 +1063,9 @@
     },
     "fx": {
       "symbol": "VND=X",
-      "price": 26062.0,
-      "change": 53.0,
-      "changePct": 0.002038,
+      "price": 26045.0,
+      "change": 36.0,
+      "changePct": 0.001384,
       "volume": 0,
       "currency": "VND",
       "exchange": "CCY",
@@ -1218,7 +1218,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 26062.0,
+          "close": 26045.0,
           "volume": 0
         }
       ],
