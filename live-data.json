@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20 14:58:30 UTC",
+  "generatedAt": "2026-12-20 19:04:58 UTC",
   "quotes": {
     "VNM": {
       "symbol": "VNM.VN",
@@ -1069,7 +1069,7 @@
       "volume": 0,
       "currency": "VND",
       "exchange": "CCY",
-      "timestamp": "2026-12-19",
+      "timestamp": "2026-12-20",
       "history": [
         {
           "date": "2026-11-10",
@@ -1217,7 +1217,7 @@
           "volume": 0
         },
         {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "close": 26045.0,
           "volume": 0
         }
