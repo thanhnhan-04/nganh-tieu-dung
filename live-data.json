@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25 06:43:12 UTC",
+  "generatedAt": "2026-12-25 14:25:29 UTC",
   "quotes": {
     "VNM": {
       "symbol": "VNM.VN",
-      "price": 53500.0,
-      "change": 1000.0,
-      "changePct": 0.019048,
-      "volume": 1015419,
+      "price": 53200.0,
+      "change": 700.0,
+      "changePct": 0.013333,
+      "volume": 1608111,
       "currency": "VND",
       "exchange": "VSE",
       "timestamp": "2026-12-25",
@@ -123,8 +123,8 @@
         },
         {
           "date": "2026-12-25",
-          "close": 53500.0,
-          "volume": 1015419
+          "close": 53200.0,
+          "volume": 1608111
         }
       ],
       "source": "Yahoo Finance chart",
@@ -133,10 +133,10 @@
     },
     "MCM": {
       "symbol": "MCM.VN",
-      "price": 24300.0,
-      "change": 100.0,
-      "changePct": 0.004132,
-      "volume": 10614,
+      "price": 24200.0,
+      "change": 0.0,
+      "changePct": 0.0,
+      "volume": 10914,
       "currency": "VND",
       "exchange": "VSE",
       "timestamp": "2026-12-25",
@@ -253,8 +253,8 @@
         },
         {
           "date": "2026-12-25",
-          "close": 24300.0,
-          "volume": 10614
+          "close": 24200.0,
+          "volume": 10914
         }
       ],
       "source": "Yahoo Finance chart",
@@ -271,10 +271,10 @@
     },
     "SAB": {
       "symbol": "SAB.VN",
-      "price": 43950.0,
-      "change": -100.0,
-      "changePct": -0.00227,
-      "volume": 673795,
+      "price": 43900.0,
+      "change": -150.0,
+      "changePct": -0.003405,
+      "volume": 1276207,
       "currency": "VND",
       "exchange": "VSE",
       "timestamp": "2026-12-25",
@@ -391,8 +391,8 @@
         },
         {
           "date": "2026-12-25",
-          "close": 43950.0,
-          "volume": 673795
+          "close": 43900.0,
+          "volume": 1276207
         }
       ],
       "source": "Yahoo Finance chart",
