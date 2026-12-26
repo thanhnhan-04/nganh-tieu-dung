@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26 03:53:39 UTC",
+  "generatedAt": "2026-12-26 10:44:19 UTC",
   "quotes": {
     "VNM": {
       "symbol": "VNM.VN",
@@ -1063,19 +1063,14 @@
     },
     "fx": {
       "symbol": "VND=X",
-      "price": 26060.0,
-      "change": 70.0,
-      "changePct": 0.002693,
+      "price": 25990.0,
+      "change": 0.0,
+      "changePct": 0.0,
       "volume": 0,
       "currency": "VND",
       "exchange": "CCY",
-      "timestamp": "2026-12-24",
+      "timestamp": "2026-12-26",
       "history": [
-        {
-          "date": "2026-11-13",
-          "close": 25674.0,
-          "volume": 0
-        },
         {
           "date": "2026-11-16",
           "close": 25711.0,
@@ -1219,6 +1214,11 @@
         {
           "date": "2026-12-24",
           "close": 26060.0,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-26",
+          "close": 25990.0,
           "volume": 0
         }
       ],
