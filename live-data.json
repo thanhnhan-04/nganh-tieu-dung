@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 18:39:00 UTC",
+  "generatedAt": "2026-12-27 22:43:12 UTC",
   "quotes": {
     "VNM": {
       "symbol": "VNM.VN",
@@ -733,9 +733,9 @@
     },
     "soybean": {
       "symbol": "ZS=F",
-      "price": 1276.5,
-      "change": -11.75,
-      "changePct": -0.009121,
+      "price": 1276.0,
+      "change": -12.25,
+      "changePct": -0.009509,
       "volume": 55464,
       "currency": "USX",
       "exchange": "CBT",
@@ -888,7 +888,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 1276.5,
+          "close": 1276.0,
           "volume": 55464
         }
       ],
