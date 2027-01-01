@@ -1,21 +1,16 @@
 {
-  "generatedAt": "2026-12-31 22:57:55 UTC",
+  "generatedAt": "2027-01-01 03:31:13 UTC",
   "quotes": {
     "VNM": {
       "symbol": "VNM.VN",
-      "price": 55000.0,
-      "change": 1000.0,
-      "changePct": 0.018519,
-      "volume": 0,
+      "price": 54800.0,
+      "change": 800.0,
+      "changePct": 0.014815,
+      "volume": 1452600,
       "currency": "VND",
       "exchange": "VSE",
       "timestamp": "2026-12-31",
       "history": [
-        {
-          "date": "2026-11-30",
-          "close": 54000.0,
-          "volume": 3751300
-        },
         {
           "date": "2026-12-01",
           "close": 54000.0,
@@ -128,8 +123,8 @@
         },
         {
           "date": "2026-12-31",
-          "close": 55000.0,
-          "volume": 0
+          "close": 54800.0,
+          "volume": 1452600
         }
       ],
       "source": "Yahoo Finance chart",
@@ -138,19 +133,14 @@
     },
     "MCM": {
       "symbol": "MCM.VN",
-      "price": 23950.0,
-      "change": -700.0,
-      "changePct": -0.028398,
-      "volume": 0,
+      "price": 23900.0,
+      "change": -800.0,
+      "changePct": -0.032389,
+      "volume": 5800,
       "currency": "VND",
       "exchange": "VSE",
       "timestamp": "2026-12-31",
       "history": [
-        {
-          "date": "2026-11-30",
-          "close": 24650.0,
-          "volume": 17800
-        },
         {
           "date": "2026-12-01",
           "close": 24700.0,
@@ -263,8 +253,8 @@
         },
         {
           "date": "2026-12-31",
-          "close": 23950.0,
-          "volume": 0
+          "close": 23900.0,
+          "volume": 5800
         }
       ],
       "source": "Yahoo Finance chart",
@@ -281,19 +271,14 @@
     },
     "SAB": {
       "symbol": "SAB.VN",
-      "price": 41750.0,
-      "change": -3150.0,
-      "changePct": -0.070156,
-      "volume": 0,
+      "price": 41600.0,
+      "change": -2900.0,
+      "changePct": -0.065169,
+      "volume": 576600,
       "currency": "VND",
       "exchange": "VSE",
       "timestamp": "2026-12-31",
       "history": [
-        {
-          "date": "2026-11-30",
-          "close": 44900.0,
-          "volume": 1245600
-        },
         {
           "date": "2026-12-01",
           "close": 44500.0,
@@ -406,8 +391,8 @@
         },
         {
           "date": "2026-12-31",
-          "close": 41750.0,
-          "volume": 0
+          "close": 41600.0,
+          "volume": 576600
         }
       ],
       "source": "Yahoo Finance chart",
@@ -569,7 +554,7 @@
         {
           "date": "2026-12-30",
           "close": 15.6,
-          "volume": 871
+          "volume": 528
         },
         {
           "date": "2026-12-31",
@@ -586,7 +571,7 @@
       "price": 17.0,
       "change": -0.63,
       "changePct": -0.035735,
-      "volume": 39829,
+      "volume": 0,
       "currency": "USX",
       "exchange": "NYB",
       "timestamp": "2026-12-31",
@@ -734,12 +719,12 @@
         {
           "date": "2026-12-30",
           "close": 16.97,
-          "volume": 56849
+          "volume": 44755
         },
         {
           "date": "2026-12-31",
           "close": 17.0,
-          "volume": 39829
+          "volume": 0
         }
       ],
       "source": "Yahoo Finance chart",
@@ -899,7 +884,7 @@
         {
           "date": "2026-12-30",
           "close": 1266.25,
-          "volume": 40961
+          "volume": 32951
         },
         {
           "date": "2026-12-31",
@@ -1064,7 +1049,7 @@
         {
           "date": "2026-12-30",
           "close": 2631.25,
-          "volume": 0
+          "volume": 4
         },
         {
           "date": "2026-12-31",
@@ -1078,9 +1063,9 @@
     },
     "fx": {
       "symbol": "VND=X",
-      "price": 26005.0,
-      "change": 35.0,
-      "changePct": 0.001348,
+      "price": 25935.0,
+      "change": -24.0,
+      "changePct": -0.000925,
       "volume": 0,
       "currency": "VND",
       "exchange": "CCY",
@@ -1233,7 +1218,7 @@
         },
         {
           "date": "2026-12-31",
-          "close": 26005.0,
+          "close": 25935.0,
           "volume": 0
         }
       ],
