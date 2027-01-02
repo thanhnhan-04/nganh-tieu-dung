@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 19:33:34 UTC",
+  "generatedAt": "2027-01-02 00:59:36 UTC",
   "quotes": {
     "VNM": {
       "symbol": "VNM.VN",
@@ -1064,8 +1064,8 @@
     "fx": {
       "symbol": "VND=X",
       "price": 25935.0,
-      "change": -24.0,
-      "changePct": -0.000925,
+      "change": -44.0,
+      "changePct": -0.001694,
       "volume": 0,
       "currency": "VND",
       "exchange": "CCY",
